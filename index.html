@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوت به طلاسی | کسب درآمد از طلا + مزایای عضویت</title>
+    <meta name="description" content="با لینک دعوت اختصاصی وارد طلاسی شوید و طلای بدون اجرت بخرید، اعتبار بدون ضامن بگیرید و با معرفی دوستان خود درآمد دائمی داشته باشید. کسب درآمد از بازار طلا با طلاسی.">
+    <meta name="keywords" content="طلاسی, خرید طلا, دعوت دوستان, طلای آب شده, بدون اجرت, درآمد از طلا, سرمایه گذاری, zcARSNOM, اعتبار خرید">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="با طلاسی، از طلا کسب درآمد کنید!">
+    <meta property="og:description" content="با طلاسی طلای بدون اجرت بخرید، اعتبار بدون ضامن بگیرید و با معرفی دوستان خود درآمد دائمی داشته باشید.">
+    <meta property="og:type" content="website">
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FinancialProduct",
+        "name": "طلاسی - دعوت و کسب درآمد",
+        "description": "پلتفرم طلاسی امکان خرید و فروش طلای آب شده بدون اجرت را فراهم می‌کند. با دعوت دوستان درآمد دائمی کسب کنید.",
+        "provider": {
+            "@type": "Organization",
+            "name": "طلاسی"
+        },
+        "offers": {
+            "@type": "Offer",
+            "description": "ثبت‌نام در طلاسی از طریق لینک دعوت و دریافت مزایای ویژه شامل تخفیف کارمزد، اعتبار خرید، و پاداش"
+        }
+    }
+    </script>
+
+    <style>
+        /* ----- Core Reset & Variables ----- */
+        :root {
+            /* Modern 2025 Palette - Deep Dark Mode with Gold Accents */
+            --gold-primary: #E7C05C;
+            --gold-light: #F5E6B8;
+            --gold-dark: #B8941F;
+            --gold-gradient: linear-gradient(135deg, #BF953F, #FCF6B5, #B38728, #FBF5B7, #AA771C);
+            --bg-deep: #0B0B0E;
+            --bg-elevated: #16161C;
+            --bg-glass: rgba(22, 22, 28, 0.75);
+            --text-primary: #F5F5F7;
+            --text-secondary: #C5C5CC;
+            --text-muted: #8E8E96;
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --border-glass: rgba(255, 255, 255, 0.15);
+            --accent-green: #2ECC71;
+            --accent-red: #E74C3C;
+            --accent-blue: #5DADE2;
+            --shadow-gold: 0 10px 40px rgba(231, 192, 92, 0.12);
+            --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.4);
+            --blur-glass: 18px;
+            --radius-sm: 12px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --radius-xl: 32px;
+            --transition-smooth: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            /* استفاده از فونت‌های سیستمی فارسی برای کارکرد کاملاً آفلاین */
+            font-family: 'IRANSans', 'Vazir', 'Yekan', 'B Nazanin', Tahoma, sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text-primary);
+            line-height: 1.8;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ----- Typography ----- */
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        .text-gradient {
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* ----- Container ----- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ----- Header / Hero Section (Glassmorphism) ----- */
+        .hero {
+            position: relative;
+            padding: 110px 0 90px;
+            text-align: center;
+            background: radial-gradient(ellipse at center, rgba(231, 192, 92, 0.05) 0%, transparent 70%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 50%, rgba(231, 192, 92, 0.06) 0%, transparent 50%);
+            animation: heroGlow 10s ease-in-out infinite;
+        }
+
+        @keyframes heroGlow {
+            0%, 100% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.2); }
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--bg-glass);
+            backdrop-filter: blur(var(--blur-glass));
+            -webkit-backdrop-filter: blur(var(--blur-glass));
+            border: 1px solid var(--border-glass);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: var(--gold-primary);
+            margin-bottom: 36px;
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        .hero-badge .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--accent-green);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.5); }
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 6vw, 3.8rem);
+            margin-bottom: 24px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            max-width: 720px;
+            margin: 0 auto 44px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ----- CTA Buttons ----- */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 38px;
+            border-radius: var(--radius-md);
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            border: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: var(--gold-gradient);
+            color: #1A1A1A;
+            box-shadow: var(--shadow-gold);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 16px 48px rgba(231, 192, 92, 0.3);
+        }
+
+        .btn-outline {
+            background: var(--bg-glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1.5px solid var(--gold-primary);
+            color: var(--gold-primary);
+        }
+
+        .btn-outline:hover {
+            background: rgba(231, 192, 92, 0.12);
+            transform: translateY(-3px);
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        /* ----- Stats Bar ----- */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 24px;
+            padding: 52px 0;
+            border-top: 1px solid var(--border-subtle);
+            border-bottom: 1px solid var(--border-subtle);
+            margin: 48px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--gold-primary);
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-top: 6px;
+        }
+
+        /* ----- Section Styles ----- */
+        .section {
+            padding: 90px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 72px;
+        }
+
+        .section-header h2 {
+            font-size: clamp(1.8rem, 5vw, 2.6rem);
+            margin-bottom: 18px;
+        }
+
+        .section-header p {
+            color: var(--text-secondary);
+            max-width: 650px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--gold-primary);
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+
+        /* ----- Benefits Grid (Glassmorphism Cards) ----- */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .benefit-card {
+            background: var(--bg-glass);
+            backdrop-filter: blur(var(--blur-glass));
+            -webkit-backdrop-filter: blur(var(--blur-glass));
+            border: 1px solid var(--border-glass);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gold-gradient);
+            opacity: 0;
+            transition: var(--transition-smooth);
+        }
+
+        .benefit-card:hover {
+            background: rgba(22, 22, 28, 0.9);
+            border-color: rgba(231, 192, 92, 0.35);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-glass);
+        }
+
+        .benefit-card:hover::before {
+            opacity: 1;
+        }
+
+        .benefit-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(231, 192, 92, 0.12);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 22px;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 14px;
+        }
+
+        .benefit-card p {
+            color: var(--text-secondary);
+            font-size: 0.98rem;
+            line-height: 1.9;
+        }
+
+        .benefit-highlight {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(46, 204, 113, 0.12);
+            color: var(--accent-green);
+            padding: 4px 14px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 14px;
+        }
+
+        /* ----- Referral Highlight Section (Immersive) ----- */
+        .referral-section {
+            background: linear-gradient(135deg, rgba(231, 192, 92, 0.08), rgba(231, 192, 92, 0.02));
+            border: 1px solid rgba(231, 192, 92, 0.2);
+            border-radius: var(--radius-xl);
+            padding: 52px;
+            margin: 48px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+        .referral-section::after {
+            content: '';
+            position: absolute;
+            bottom: -70px;
+            right: -70px;
+            width: 220px;
+            height: 220px;
+            background: radial-gradient(circle, rgba(231, 192, 92, 0.12) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .referral-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent-green);
+            color: #fff;
+            padding: 8px 22px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 28px;
+        }
+
+        .referral-commission {
+            font-size: 3.8rem;
+            font-weight: 900;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .referral-link-box {
+            background: var(--bg-deep);
+            border: 2px dashed var(--gold-primary);
+            border-radius: var(--radius-md);
+            padding: 22px;
+            margin: 28px auto;
+            max-width: 520px;
+            word-break: break-all;
+            font-family: monospace;
+            font-size: 1rem;
+            color: var(--gold-primary);
+            direction: ltr;
+            text-align: center;
+        }
+
+        /* ----- Table ----- */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 48px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border-subtle);
+        }
+
+        thead {
+            background: rgba(231, 192, 92, 0.08);
+        }
+
+        th {
+            padding: 18px 22px;
+            text-align: right;
+            font-weight: 700;
+            color: var(--gold-primary);
+            font-size: 1rem;
+        }
+
+        td {
+            padding: 18px 22px;
+            border-top: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        tr:hover td {
+            background: rgba(231, 192, 92, 0.04);
+        }
+
+        .check-icon {
+            color: var(--accent-green);
+        }
+
+        /* ----- Testimonials ----- */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+        }
+
+        .testimonial-card {
+            background: var(--bg-glass);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-glass);
+            border-radius: var(--radius-lg);
+            padding: 36px;
+            transition: var(--transition-smooth);
+        }
+
+        .testimonial-card:hover {
+            border-color: rgba(231, 192, 92, 0.35);
+            box-shadow: var(--shadow-glass);
+            transform: translateY(-4px);
+        }
+
+        .testimonial-stars {
+            color: var(--gold-primary);
+            font-size: 1.3rem;
+            margin-bottom: 14px;
+        }
+
+        .testimonial-text {
+            color: var(--text-secondary);
+            font-style: italic;
+            margin-bottom: 18px;
+            line-height: 2.0;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .testimonial-role {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        /* ----- FAQ ----- */
+        .faq-list {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--bg-glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            margin-bottom: 18px;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+        }
+
+        .faq-item:hover {
+            border-color: rgba(231, 192, 92, 0.35);
+        }
+
+        .faq-question {
+            padding: 22px 26px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            padding: 0 26px 22px;
+            color: var(--text-secondary);
+            line-height: 2.0;
+        }
+
+        /* ----- Footer CTA ----- */
+        .cta-section {
+            text-align: center;
+            padding: 110px 0;
+            background: radial-gradient(ellipse at center, rgba(231, 192, 92, 0.07) 0%, transparent 70%);
+        }
+
+        .cta-section h2 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 24px;
+        }
+
+        .cta-section p {
+            color: var(--text-secondary);
+            max-width: 640px;
+            margin: 0 auto 44px;
+            font-size: 1.15rem;
+        }
+
+        /* ----- Footer ----- */
+        .footer {
+            border-top: 1px solid var(--border-subtle);
+            padding: 44px 0;
+            text-align: center;
+        }
+
+        .footer p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        .footer a {
+            color: var(--gold-primary);
+            text-decoration: none;
+        }
+
+        /* ----- Responsive ----- */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 70px 0 56px;
+            }
+            .section {
+                padding: 60px 0;
+            }
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            .referral-section {
+                padding: 32px 22px;
+            }
+            .referral-commission {
+                font-size: 2.8rem;
+            }
+            .btn {
+                padding: 14px 30px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+    <!-- هیچ فونت خارجی بارگذاری نشده؛ صفحه کاملاً آفلاین قابل استفاده است -->
+</head>
+<body>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                پلتفرم رسمی و دارای مجوز
+            </div>
+            <h1>
+                با <span class="text-gradient">طلاسی</span>، از بازار طلا<br>درآمد طلایی بسازید
+            </h1>
+            <p class="hero-subtitle">
+                طلای آب شده بدون اجرت بخرید، اعتبار بدون ضامن دریافت کنید و با دعوت دوستان، یک درآمد دائمی و مطمئن برای خود ایجاد کنید.
+            </p>
+            <div class="btn-group">
+                <a href="https://talasea.ir/onboarding?r=zcARSNOM" class="btn btn-primary" rel="nofollow">
+                    🚀 شروع کنید و هدیه بگیرید
+                </a>
+                <a href="#benefits" class="btn btn-outline">
+                    📋 مشاهده همه مزایا
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== STATS BAR ==================== -->
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-value">۱۰۰٬۰۰۰</div>
+                <div class="stat-label">حداقل سرمایه‌گذاری (تومان)</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">۲۴/۷</div>
+                <div class="stat-label">معاملات شبانه‌روزی</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">۲۰٪</div>
+                <div class="stat-label">پاداش دعوت دوستان</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">۰.۵٪</div>
+                <div class="stat-label">کارمزد اعتبار خرید</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== BENEFITS SECTION ==================== -->
+    <section class="section" id="benefits">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">مزایای ویژه</div>
+                <h2>چرا <span class="text-gradient">طلاسی</span> انتخابی هوشمندانه است؟</h2>
+                <p>تمام امکاناتی که برای یک سرمایه‌گذاری امن، هوشمند و سودآور نیاز دارید، یکجا در طلاسی جمع شده است.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <!-- Benefit 1 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>خرید طلای آب شده بدون اجرت</h3>
+                    <p>در طلاسی بدون پرداخت حتی یک ریال اجرت ساخت، طلای آب شده ۱۸ عیار بخرید. قیمت‌ها شفاف، لحظه‌ای و کاملاً رقابتی هستند.</p>
+                    <div class="benefit-highlight">✓ بدون اجرت ساخت</div>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">📉</div>
+                    <h3>سرمایه‌گذاری از ۱۰۰ هزار تومان</h3>
+                    <p>برای شروع سرمایه‌گذاری در طلا، نیازی به سرمایه میلیونی ندارید. با حداقل ۱۰۰ هزار تومان هم می‌توانید صاحب طلا شوید.</p>
+                    <div class="benefit-highlight">✓ مناسب همه بودجه‌ها</div>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">👥</div>
+                    <h3>درآمد دائمی از دعوت دوستان</h3>
+                    <p>با کد دعوت شخصی‌تان، دوستان را به طلاسی دعوت کنید و <strong>تا ۲۰٪ از کارمزد معاملات</strong> آن‌ها را مادام‌العمر دریافت کنید. یک سیستم زیرمجموعه‌گیری قدرتمند و شفاف!</p>
+                    <div class="benefit-highlight">🔥 محبوب‌ترین قابلیت</div>
+                </div>
+
+                <!-- Benefit 4 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎁</div>
+                    <h3>هدیه طلای رایگان</h3>
+                    <p>با ثبت‌نام در طلاسی و تکمیل احراز هویت، تا <strong>۱۰ سوت طلا</strong> (معادل حدود ۱۸۰ هزار تومان) به‌صورت هدیه دریافت کنید. این هدیه بلافاصله قابل برداشت است.</p>
+                    <div class="benefit-highlight">🎁 هدیه خوش‌آمدگویی</div>
+                </div>
+
+                <!-- Benefit 5 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏦</div>
+                    <h3>اعتبار خرید بدون ضامن و بهره</h3>
+                    <p>با پشتوانه طلای خودتان، اعتبار خرید تا سقف ۱۵۰ میلیون تومان دریافت کنید؛ بدون نیاز به ضامن و بدون هیچ بهره‌ای! کارمزد این اعتبار فقط ۰.۵٪ است.</p>
+                    <div class="benefit-highlight">✓ بدون ضامن</div>
+                </div>
+
+                <!-- Benefit 6 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>امنیت و بیمه رایگان طلا</h3>
+                    <p>دارایی طلای شما کاملاً بیمه شده و امن نگهداری می‌شود. طلاسی با همکاری بیمه کوثر، برای اولین بار در خاورمیانه، دارایی دیجیتال کاربران را به‌طور کامل بیمه کرده است.</p>
+                    <div class="benefit-highlight">🛡️ بیمه رایگان</div>
+                </div>
+
+                <!-- Benefit 7 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">📊</div>
+                    <h3>ابزارهای تحلیل حرفه‌ای بازار</h3>
+                    <p>نمودارهای ۲۴ ساعته، هفتگی و ماهانه طلا، قیمت لحظه‌ای سکه و انس جهانی، میانگین متحرک (SMA/EMA)، سطوح حمایت و مقاومت و ماشین حساب پیشرفته طلا همگی در اختیار شماست.</p>
+                    <div class="benefit-highlight">📈 تحلیل تکنیکال</div>
+                </div>
+
+                <!-- Benefit 8 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚚</div>
+                    <h3>تحویل فیزیکی درب منزل</h3>
+                    <p>هر زمان که بخواهید، می‌توانید موجودی طلای خود را به‌صورت فیزیکی (شمش طلا) از ۳۰ سوت به بالا، درب منزل در سراسر ایران تحویل بگیرید.</p>
+                    <div class="benefit-highlight">🚚 ارسال سراسری</div>
+                </div>
+
+                <!-- Benefit 9 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔄</div>
+                    <h3>پس‌انداز خودکار هوشمند</h3>
+                    <p>با قابلیت پس‌انداز خودکار، می‌توانید به‌صورت دوره‌ای و منظم طلا بخرید و با میانگین‌گیری قیمت، ریسک سرمایه‌گذاری‌تان را به حداقل برسانید.</p>
+                    <div class="benefit-highlight">🤖 خرید خودکار</div>
+                </div>
+
+                <!-- Benefit 10 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">📞</div>
+                    <h3>پشتیبانی ۲۴ ساعته</h3>
+                    <p>کارشناسان پشتیبانی طلاسی در تمام ساعات شبانه‌روز و ۷ روز هفته آماده پاسخگویی به سوالات و مشکلات شما هستند.</p>
+                    <div class="benefit-highlight">📞 ۲۴/۷</div>
+                </div>
+
+                <!-- Benefit 11 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">📋</div>
+                    <h3>گزارش‌های شفاف و دقیق</h3>
+                    <p>تمامی فعالیت‌های شما اعم از خرید، فروش، واریز، برداشت و تحویل فیزیکی در گزارش‌هایی کاملاً شفاف و دقیق ثبت می‌شود.</p>
+                    <div class="benefit-highlight">✓ شفافیت کامل</div>
+                </div>
+
+                <!-- Benefit 12 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>سفارش با قیمت دلخواه</h3>
+                    <p>می‌توانید سفارش خرید یا فروش خود را در قیمت مورد نظرتان ثبت کنید تا زمانی که بازار به آن قیمت رسید، معامله به‌صورت خودکار انجام شود.</p>
+                    <div class="benefit-highlight">🎯 حد ضرر و سود</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== REFERRAL HIGHLIGHT ==================== -->
+    <section class="section">
+        <div class="container">
+            <div class="referral-section">
+                <div class="referral-badge">
+                    ⭐ فرصت طلایی کسب درآمد
+                </div>
+                <h2 style="margin-bottom:18px;">با دعوت دوستان، <span class="text-gradient">درآمد دائمی</span> بسازید!</h2>
+                <p style="color:var(--text-secondary);margin-bottom:28px;">
+                    هر نفر که با لینک دعوت شما عضو طلاسی شود، <strong>تا ۲۰٪ از کارمزد معاملاتش</strong> تا آخر عمر به حساب شما واریز می‌شود. بدون سقف، بدون محدودیت!
+                </p>
+                <div class="referral-commission">۲۰٪ پورسانت دائمی</div>
+                <p style="color:var(--text-muted);margin-top:10px;font-size:0.9rem;">
+                    (۳ سوت طلا به ازای هر دعوت + ۲۰٪ از کارمزد معاملات)
+                </p>
+                <div style="margin-top:28px;">
+                    <p style="color:var(--text-secondary);margin-bottom:14px;">🔗 لینک دعوت اختصاصی شما:</p>
+                    <div class="referral-link-box">
+                        https://talasea.ir/onboarding?r=zcARSNOM
+                    </div>
+                </div>
+                <a href="https://talasea.ir/onboarding?r=zcARSNOM" class="btn btn-primary" style="margin-top:24px;" rel="nofollow">
+                    📤 دریافت لینک دعوت شخصی
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COMPARISON TABLE ==================== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">مقایسه</div>
+                <h2>طلاسی در برابر روش‌های سنتی</h2>
+                <p>ببینید چرا طلاسی انتخاب هوشمندانه‌تری برای سرمایه‌گذاری در طلاست.</p>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ویژگی</th>
+                            <th>طلاسی</th>
+                            <th>طلافروشی سنتی</th>
+                            <th>صندوق طلا</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>اجرت ساخت</td>
+                            <td><span class="check-icon">✓ بدون اجرت</span></td>
+                            <td>۷٪ تا ۲۵٪</td>
+                            <td>بدون اجرت</td>
+                        </tr>
+                        <tr>
+                            <td>حداقل سرمایه</td>
+                            <td><span class="check-icon">✓ ۱۰۰ هزار تومان</span></td>
+                            <td>چند میلیون تومان</td>
+                            <td>۱۰۰ هزار تومان</td>
+                        </tr>
+                        <tr>
+                            <td>ساعت معاملات</td>
+                            <td><span class="check-icon">✓ ۲۴ ساعته</span></td>
+                            <td>محدود</td>
+                            <td>ساعات بورس</td>
+                        </tr>
+                        <tr>
+                            <td>تحویل فیزیکی</td>
+                            <td><span class="check-icon">✓ بله (درب منزل)</span></td>
+                            <td>حضوری</td>
+                            <td>خیر</td>
+                        </tr>
+                        <tr>
+                            <td>بیمه دارایی</td>
+                            <td><span class="check-icon">✓ بیمه رایگان</span></td>
+                            <td>خیر</td>
+                            <td>خیر</td>
+                        </tr>
+                        <tr>
+                            <td>اعتبار خرید</td>
+                            <td><span class="check-icon">✓ تا ۱۵۰ میلیون</span></td>
+                            <td>خیر</td>
+                            <td>خیر</td>
+                        </tr>
+                        <tr>
+                            <td>کسب درآمد از دعوت</td>
+                            <td><span class="check-icon">✓ ۲۰٪ پورسانت</span></td>
+                            <td>خیر</td>
+                            <td>خیر</td>
+                        </tr>
+                        <tr>
+                            <td>ابزار تحلیل</td>
+                            <td><span class="check-icon">✓ کامل و حرفه‌ای</span></td>
+                            <td>خیر</td>
+                            <td>محدود</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">نظرات کاربران</div>
+                <h2>کاربران درباره <span class="text-gradient">طلاسی</span> چه می‌گویند؟</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "بهترین تصمیم مالی که گرفتم، عضویت در طلاسی بود. با حداقل سرمایه شروع کردم و الان ماهی چند میلیون از دعوت دوستانم درآمد دارم. همه چیز شفاف و امن هست."
+                    </p>
+                    <div class="testimonial-author">امیرحسین رضایی</div>
+                    <div class="testimonial-role">کاربر طلایی طلاسی</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "واقعاً از خرید طلای بدون اجرت لذت می‌برم. هر وقت پول اضافه دارم، سریع طلا می‌خرم و خیالم از بابت تورم راحته."
+                    </p>
+                    <div class="testimonial-author">سارا محمدی</div>
+                    <div class="testimonial-role">سرمایه‌گذار خرد</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "سیستم زیرمجموعه‌گیری طلاسی فوق‌العاده‌ست. تا حالا از هیچ پلتفرمی چنین درآمد دائمی و مطمئنی نداشتم. به همه دوستام پیشنهاد دادم."
+                    </p>
+                    <div class="testimonial-author">محمد کریمی</div>
+                    <div class="testimonial-role">بازاریاب دیجیتال</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">سوالات متداول</div>
+                <h2>هر سوالی دارید، <span class="text-gradient">پاسخش اینجاست</span></h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        🏅 آیا طلاسی معتبر و دارای مجوز است؟
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        بله، طلاسی دارای نماد اعتماد الکترونیکی (اینماد)، مجوز فعالیت از سازمان نظام صنفی رایانه‌ای کشور، مجوز سامانه معاملات آنلاین طلای آب شده و مجوز اتحادیه کسب‌وکارهای مجازی است.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        💰 حداقل مبلغ برای خرید طلا در طلاسی چقدر است؟
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        شما می‌توانید با حداقل <strong>۱۰۰ هزار تومان</strong> در طلاسی طلای آب شده بخرید. این یعنی سرمایه‌گذاری در طلا برای همه افراد با هر سطح بودجه‌ای امکان‌پذیر است.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        🤝 سیستم دعوت دوستان طلاسی چگونه کار می‌کند؟
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        پس از ثبت‌نام از طریق لینک دعوت اختصاصی، کد دعوت شخصی خود را دریافت می‌کنید. با دعوت دوستان، به ازای احراز هویت هر نفر <strong>۳ سوت طلا</strong> هدیه می‌گیرید و <strong>۲۰٪ از کارمزد معاملات</strong> آن‌ها را به‌صورت مادام‌العمر دریافت می‌کنید.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        🚚 آیا می‌توانم طلای خود را به‌صورت فیزیکی دریافت کنم؟
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        بله، شما می‌توانید موجودی طلای خود را از <strong>۳۰ سوت</strong> به بالا به‌صورت فیزیکی (شمش طلا) درب منزل در سراسر ایران تحویل بگیرید.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FINAL CTA ==================== -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>آماده‌اید تا <span class="text-gradient">آینده مالی</span> خود را متحول کنید؟</h2>
+            <p>
+                همین حالا با لینک دعوت اختصاصی ثبت‌نام کنید و از تمام مزایای طلایی آن بهره‌مند شوید. طلای بدون اجرت بخرید، درآمد دائمی بسازید و با خیال راحت سرمایه‌گذاری کنید.
+            </p>
+            <div class="btn-group">
+                <a href="https://talasea.ir/onboarding?r=zcARSNOM" class="btn btn-primary" rel="nofollow">
+                    🔥 همین حالا شروع کنید
+                </a>
+                <a href="https://talasea.ir/onboarding?r=zcARSNOM" class="btn btn-outline" rel="nofollow">
+                    📤 دریافت لینک دعوت شخصی
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                © ۱۴۰۴ - تمامی حقوق محفوظ است. | این صفحه توسط یکی از کاربران طلاسی ایجاد شده است. برای عضویت و بهره‌مندی از مزایا، <a href="https://talasea.ir/onboarding?r=zcARSNOM" rel="nofollow">همین حالا کلیک کنید</a>.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
